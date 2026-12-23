@@ -6,7 +6,7 @@ A universal, full-stack Machine Learning web application that works on **any upl
 **Department of Computer Science & Engineering**  
 Maa Pateshwari Devi, Rajkiya Engineering College • Dr. A.P.J. Abdul Kalam Technical University (AKTU)
 
-- **Project Guide:** Dr. Rohit Tripathi (Associate Professor)
+- **Project Guide:** Mr. Ankit Kumar Bharti (Assistant Professor)
 - **Team Members:**
   - Som Singh (`2412140100060`) — ML & Database Developer
   - Savita Kumari (`2412140100052`) — Backend Developer

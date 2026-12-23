@@ -55,7 +55,7 @@ export default function AboutPage() {
               Project Guide
             </p>
             <p className="text-base font-bold text-slate-900">
-              Dr. Rohit Tripathi <span className="font-normal text-slate-600">(Associate Professor)</span>
+              Mr. Ankit Kumar Bharti <span className="font-normal text-slate-600">(Assistant Professor)</span>
             </p>
           </div>
         </div>

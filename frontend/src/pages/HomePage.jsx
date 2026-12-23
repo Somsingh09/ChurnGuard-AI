@@ -158,7 +158,7 @@ export default function HomePage({ onNavigate, activeDataset, thresholds }) {
               B.Tech CSE Mini Project • Maa Pateshwari Devi, Rajkiya Engineering College (AKTU)
             </p>
             <p className="text-xs text-slate-500">
-              Team: Som Singh, Savita Kumari, Sonali Singh • Guide: Dr. Rohit Tripathi
+              Team: Som Singh, Savita Kumari, Sonali Singh • Guide: Mr. Ankit Kumar Bharti (Assistant Professor)
             </p>
           </div>
         </div>
