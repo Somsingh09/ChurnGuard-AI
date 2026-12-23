@@ -1,0 +1,158 @@
+{
+  "dataset_id": "bank_churn_ad81de",
+  "name": "Bank Customer Churn",
+  "created_at": "2026-12-12T12:57:56.403352+00:00",
+  "target_column": "Exited",
+  "id_column": "CustomerId",
+  "positive_label": "1",
+  "negative_label": "0",
+  "column_types": {
+    "CustomerId": "id",
+    "CreditScore": "numeric",
+    "Geography": "categorical",
+    "Gender": "categorical",
+    "Age": "numeric",
+    "Tenure": "numeric",
+    "Balance": "numeric",
+    "NumOfProducts": "numeric",
+    "HasCrCard": "categorical",
+    "IsActiveMember": "categorical",
+    "EstimatedSalary": "numeric",
+    "Exited": "target"
+  },
+  "numeric_features": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "EstimatedSalary"
+  ],
+  "categorical_features": [
+    "Geography",
+    "Gender",
+    "HasCrCard",
+    "IsActiveMember"
+  ],
+  "all_features": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "EstimatedSalary",
+    "Geography",
+    "Gender",
+    "HasCrCard",
+    "IsActiveMember"
+  ],
+  "features": [
+    {
+      "name": "CreditScore",
+      "kind": "numeric",
+      "min": 350.0,
+      "max": 849.0,
+      "default": 591,
+      "step": 1.0,
+      "is_int": true
+    },
+    {
+      "name": "Geography",
+      "kind": "categorical",
+      "unique_values": [
+        "France",
+        "Spain",
+        "Germany"
+      ],
+      "default": "France"
+    },
+    {
+      "name": "Gender",
+      "kind": "categorical",
+      "unique_values": [
+        "Male",
+        "Female"
+      ],
+      "default": "Male"
+    },
+    {
+      "name": "Age",
+      "kind": "numeric",
+      "min": 18.0,
+      "max": 74.0,
+      "default": 46,
+      "step": 1.0,
+      "is_int": true
+    },
+    {
+      "name": "Tenure",
+      "kind": "numeric",
+      "min": 0.0,
+      "max": 9.0,
+      "default": 5,
+      "step": 1.0,
+      "is_int": true
+    },
+    {
+      "name": "Balance",
+      "kind": "numeric",
+      "min": 113.63,
+      "max": 199953.07,
+      "default": 98531.92,
+      "step": 1998.39,
+      "is_int": false
+    },
+    {
+      "name": "NumOfProducts",
+      "kind": "numeric",
+      "min": 1.0,
+      "max": 3.0,
+      "default": 2,
+      "step": 1.0,
+      "is_int": true
+    },
+    {
+      "name": "HasCrCard",
+      "kind": "categorical",
+      "unique_values": [
+        "1",
+        "0"
+      ],
+      "default": "1"
+    },
+    {
+      "name": "IsActiveMember",
+      "kind": "categorical",
+      "unique_values": [
+        "1",
+        "0"
+      ],
+      "default": "1"
+    },
+    {
+      "name": "EstimatedSalary",
+      "kind": "numeric",
+      "min": 20152.85,
+      "max": 179996.32,
+      "default": 101215.39,
+      "step": 1598.43,
+      "is_int": false
+    }
+  ],
+  "revenue_column": "Balance",
+  "quality": {
+    "rows": 1000,
+    "columns": 12,
+    "missing_values_total": 0,
+    "missing_pct": 0.0,
+    "missing_by_column": {},
+    "duplicate_rows": 0,
+    "class_balance": {
+      "positive_label": "1",
+      "negative_label": "0",
+      "churned": 154,
+      "retained": 846,
+      "churn_rate_pct": 15.4
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "dataset_id": "saas_churn_378d32",
+  "name": "SaaS Attrition Custom",
+  "created_at": "2026-12-12T12:58:15.338513+00:00",
+  "target_column": "Attrition",
+  "id_column": "AccountID",
+  "positive_label": "True",
+  "negative_label": "False",
+  "column_types": {
+    "AccountID": "id",
+    "PlanTier": "categorical",
+    "MonthlySpend": "numeric",
+    "SupportTickets": "numeric",
+    "SeatsUsed": "numeric",
+    "BillingCycle": "categorical",
+    "Attrition": "target"
+  },
+  "numeric_features": [
+    "MonthlySpend",
+    "SupportTickets",
+    "SeatsUsed"
+  ],
+  "categorical_features": [
+    "PlanTier",
+    "BillingCycle"
+  ],
+  "all_features": [
+    "MonthlySpend",
+    "SupportTickets",
+    "SeatsUsed",
+    "PlanTier",
+    "BillingCycle"
+  ],
+  "features": [
+    {
+      "name": "PlanTier",
+      "kind": "categorical",
+      "unique_values": [
+        "Free",
+        "Pro",
+        "Enterprise"
+      ],
+      "default": "Free"
+    },
+    {
+      "name": "MonthlySpend",
+      "kind": "numeric",
+      "min": 0.0,
+      "max": 199.0,
+      "default": 49,
+      "step": 1.0,
+      "is_int": true
+    },
+    {
+      "name": "SupportTickets",
+      "kind": "numeric",
+      "min": 0.0,
+      "max": 11.0,
+      "default": 6,
+      "step": 1.0,
+      "is_int": true
+    },
+    {
+      "name": "SeatsUsed",
+      "kind": "numeric",
+      "min": 1.0,
+      "max": 49.0,
+      "default": 24,
+      "step": 1.0,
+      "is_int": true
+    },
+    {
+      "name": "BillingCycle",
+      "kind": "categorical",
+      "unique_values": [
+        "Annual",
+        "Monthly"
+      ],
+      "default": "Annual"
+    }
+  ],
+  "revenue_column": "MonthlySpend",
+  "quality": {
+    "rows": 300,
+    "columns": 7,
+    "missing_values_total": 12,
+    "missing_pct": 0.57,
+    "missing_by_column": {
+      "MonthlySpend": 12
+    },
+    "duplicate_rows": 0,
+    "class_balance": {
+      "positive_label": "True",
+      "negative_label": "False",
+      "churned": 158,
+      "retained": 142,
+      "churn_rate_pct": 52.67
+    }
+  }
+}
